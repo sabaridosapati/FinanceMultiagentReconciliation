@@ -1,0 +1,17 @@
+{
+  "021000021": {
+    "participant_name": "JPMorgan Chase",
+    "active": true,
+    "rtn_check_digit_valid": true
+  },
+  "011401533": {
+    "participant_name": "People's United Bank",
+    "active": true,
+    "rtn_check_digit_valid": true
+  },
+  "121000248": {
+    "participant_name": "Wells Fargo",
+    "active": true,
+    "rtn_check_digit_valid": true
+  }
+}

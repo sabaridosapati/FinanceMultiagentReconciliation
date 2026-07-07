@@ -1,0 +1,6 @@
+.env
+paymentrecon/
+__pycache__/
+*.pyc
+data/ledger.json
+plan.md

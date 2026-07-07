@@ -1,0 +1,68 @@
+{
+  "CUST002": {
+    "name": "J. Alvarez",
+    "account_last4": "8830",
+    "account_status": "active",
+    "available_balance_cents": 12000,
+    "kyc_verified": true
+  },
+  "CUST004": {
+    "name": "P. Nguyen",
+    "account_last4": "5567",
+    "account_status": "active",
+    "available_balance_cents": 8000,
+    "kyc_verified": true
+  },
+  "CUST007": {
+    "name": "no matching customer record",
+    "account_last4": null,
+    "account_status": "not_found",
+    "available_balance_cents": null,
+    "kyc_verified": false
+  },
+  "CUST010": {
+    "name": "R. Whitfield",
+    "account_last4": "4491",
+    "account_status": "active",
+    "available_balance_cents": 950000,
+    "kyc_verified": true
+  },
+  "CUST012": {
+    "name": "S. Okafor",
+    "account_last4": "1156",
+    "account_status": "active",
+    "available_balance_cents": 62000,
+    "kyc_verified": true,
+    "disputed_transactions": [
+      "TR1012"
+    ]
+  },
+  "CUST014": {
+    "name": "M. Delgado",
+    "account_last4": "7712",
+    "account_status": "closed",
+    "available_balance_cents": 0,
+    "kyc_verified": true,
+    "authorization_revoked_date": "2026-06-20"
+  },
+  "CUST018": {
+    "name": "A. Petrov",
+    "account_last4": "8845",
+    "account_status": "active",
+    "available_balance_cents": 41000,
+    "kyc_verified": true,
+    "disputed_transactions": [
+      "TR1018"
+    ]
+  },
+  "CUST022": {
+    "name": "Meridian Supply Co.",
+    "account_last4": "2245",
+    "account_status": "active",
+    "available_balance_cents": 220000,
+    "kyc_verified": true,
+    "disputed_transactions": [
+      "TR1022"
+    ]
+  }
+}
